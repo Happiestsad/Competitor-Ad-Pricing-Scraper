@@ -1,0 +1,48 @@
+[
+  {
+    "competitor_name": "Apple",
+    "product_or_plan_name": "iPad 11″ (A16)",
+    "price": "₹3000 instant cashback",
+    "billing_cycle": "one-time",
+    "promotional_banner_or_ad_copy": "Get up to 6 months of No Cost EMI plus ₹3000 instant cashback on iPad with eligible cards.",
+    "key_features": [
+      "Superfast A16 chip",
+      "128GB of starting storage",
+      "27.59 cm (11″) Liquid Retina display",
+      "Supports Apple Pencil and Magic Keyboard Folio",
+      "12MP Center Stage camera",
+      "All-day battery life"
+    ],
+    "source_url": "https://www.apple.com/in/ipad-11/",
+    "scraped_at": "2026-12-06 02:58:00 UTC"
+  },
+  {
+    "competitor_name": "Bacca Bucci",
+    "product_or_plan_name": "Bacca Bucci Men Lace Up Boots",
+    "price": "₹1,765.00",
+    "billing_cycle": "one-time",
+    "promotional_banner_or_ad_copy": "Wardrobe Refresh Sale -50% off",
+    "key_features": [
+      "Elastic wearable upper",
+      "Mild waterproof exterior",
+      "Breathable material",
+      "Ankle-high cold-weather seam-sealed design",
+      "High traction anti-slip rubber outsole"
+    ],
+    "source_url": "https://www.amazon.in/Bacca-Bucci-7-Eye-Boots-Inspired/dp/B0BJ7JP4NJ/?_encoding=UTF8&ie=UTF8&sp_csd=d2lkZ2V0TmFtZT1zcF9ob21lcGFnZV9ibGVuZGVk&aref=WZvDwuoWa7&sp_cr=ZAZ&psc=1",
+    "scraped_at": "2026-12-06 02:54:55 UTC"
+  },
+  {
+    "competitor_name": "Books to Scrape",
+    "product_or_plan_name": "A Light in the Attic",
+    "price": "£51.77",
+    "billing_cycle": "one-time",
+    "promotional_banner_or_ad_copy": "We love being scraped! Warning! This is a demo website for web scraping purposes.",
+    "key_features": [
+      "Classic collection of poetry and drawings from Shel Silverstein",
+      "20th anniversary special edition",
+      "Humorous and creative verse",
+      "In stock (22 available)"
+    ]
+  }
+]
