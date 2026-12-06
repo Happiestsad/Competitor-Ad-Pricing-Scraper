@@ -35,6 +35,8 @@ python scraper.py https://example.com/pricing
 ```
 
 The script prints a summary in your terminal and saves the structured JSON to `results.json`.
+
+##Sample
 <div style="display:flex; gap:10px; flex-wrap: wrap;">
   <img src="Assets/a834c442-dabc-48cd-b2fc-d1b91acf735a.png" alt="Home Screen" width="400"/>
 </div>
